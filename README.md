@@ -25,4 +25,3 @@ Course project for CSE303. The project follows the airline assignment brief. The
 The default local XAMPP connection is configured in `htdocs/airline_reservation/config/db.php` (`root` with no password). Change those values if your MySQL account differs. The demo login is `admin@airline.com` with password `admin123`. New accounts register with a username, email, and password; passwords are stored with PHP's `password_hash`.
 
 The app provides login/logout, registration, a dashboard, and CRUD pages for flights, passengers, bookings, and payments. Forms use prepared statements and CSRF tokens. Flight validation checks airport/time consistency; the SQL triggers reject duplicate active seats, recalculate payment totals on update, and log deleted bookings.
-
